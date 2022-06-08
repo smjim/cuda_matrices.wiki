@@ -10,7 +10,7 @@ Welcome to the cuda_matrices wiki!
 
 # Interesting notes:
 
-* The so-called "Hilbert Matrix" is infamous for its non-singularity, and is an excellent candidate for testing the numerical stability of any matrix algorithm
+* The so-called "Hilbert Matrix" is infamous for its non-singularity for any size n, and is an excellent candidate for testing the numerical stability of any matrix algorithm
 
 ## Papers I've investigated:
 
