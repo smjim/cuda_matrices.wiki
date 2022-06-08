@@ -12,6 +12,6 @@ Welcome to the cuda_matrices wiki!
 
 * The so-called "Hilbert Matrix" is infamous for its non-singularity, and is an excellent candidate for testing the numerical stability of any matrix algorithm
 
-# Papers I've investigated
+## Papers I've investigated:
 
-Sadal Anisul Haque, Marc Moreno Maza. _Determinant Computation on the GPU using the Condensation Method_. https://sci-hub.st/10.1088/1742-6596/341/1/012031
+1. Sadal Anisul Haque, Marc Moreno Maza. _Determinant Computation on the GPU using the Condensation Method_. https://sci-hub.st/10.1088/1742-6596/341/1/012031
